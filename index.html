@@ -547,6 +547,47 @@
       font-size: 0.82rem;
       color: var(--text-dim);
     }
+
+    /* ==========================================================================
+       Our Games
+       ========================================================================== */
+    .games-section {
+      margin-bottom: 3.5rem;
+    }
+
+    .game-card {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .game-card h3 {
+      margin-bottom: 0.4rem;
+    }
+
+    .game-card p {
+      margin-bottom: 0;
+      max-width: 60ch;
+    }
+
+    .game-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .text-link {
+      font-size: 0.88rem;
+      color: var(--accent-cyan);
+      text-decoration: none;
+    }
+
+    .text-link:hover {
+      text-decoration: underline;
+    }
   </style>
 </head>
 <body>
@@ -850,6 +891,29 @@
           </ul>
         </article>
       </div>
+    </section>
+
+    <!-- ======================================================================
+         Our Games
+         ====================================================================== -->
+    <section class="games-section" id="games">
+      <div class="section-header">
+        <h2>Our Games</h2>
+        <p>Games designed, built and published by Data Simples Ltd.</p>
+      </div>
+
+      <article class="cap-card game-card">
+        <div>
+          <h3>Pattern Shift</h3>
+          <p>
+            A relaxing spatial puzzle game. Move blocks to build the target shape, clear it and chain combos across 100 handcrafted levels, plus a Daily Puzzle and Endless mode.
+          </p>
+        </div>
+        <div class="game-links">
+          <a href="https://play.google.com/store/apps/details?id=com.dsl.pattern_shift" class="btn btn-primary" target="_blank" rel="noopener">Get it on Google Play</a>
+          <a href="privacy.html" class="text-link">Privacy policy</a>
+        </div>
+      </article>
     </section>
 
     <!-- ======================================================================

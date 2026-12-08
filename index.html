@@ -556,11 +556,15 @@
     }
 
     .game-card {
-      display: flex;
+      flex-direction: row;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
       gap: 1.25rem;
+    }
+
+    .game-card > div:first-child {
+      flex: 1 1 320px;
     }
 
     .game-card h3 {

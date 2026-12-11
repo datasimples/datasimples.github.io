@@ -583,6 +583,16 @@
       gap: 0.85rem;
     }
 
+    .game-card + .game-card {
+      margin-top: 1.25rem;
+    }
+
+    .btn-soon {
+      opacity: 0.6;
+      cursor: default;
+      pointer-events: none;
+    }
+
     .text-link {
       font-size: 0.88rem;
       color: var(--accent-cyan);
@@ -916,6 +926,21 @@
         <div class="game-links">
           <a href="https://play.google.com/store/apps/details?id=com.dsl.pattern_shift" class="btn btn-primary" target="_blank" rel="noopener">Get it on Google Play</a>
           <a href="privacy.html" class="text-link">Privacy policy</a>
+        </div>
+      </article>
+
+      <article class="cap-card game-card">
+        <div>
+          <h3>Blast Evolution</h3>
+          <p>
+            A fast, satisfying block puzzle. Drop shapes on the 8&times;8 board, clear rows and columns, chain combos and unleash special blocks, across Classic, Timed, Survival, Challenge, Stages and Daily modes.
+          </p>
+        </div>
+        <div class="game-links">
+          <!-- Google Play placeholder: when the app is live, replace this line with
+               <a href="https://play.google.com/store/apps/details?id=com.dsl.blastevolution" class="btn btn-primary" target="_blank" rel="noopener">Get it on Google Play</a> -->
+          <span class="btn btn-secondary btn-soon" aria-disabled="true">Coming soon to Google Play</span>
+          <a href="BlastEvolutionPrivacy.html" class="text-link">Privacy policy</a>
         </div>
       </article>
     </section>
